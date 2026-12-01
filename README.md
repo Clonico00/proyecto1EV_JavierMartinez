@@ -1,4 +1,24 @@
-# Proyecto 1ª Evaluacion: Senderismo por Javier Martinez
+# 🥾 Rutas de Senderismo
+
+Aplicación web en **PHP** con una arquitectura **MVC hecha a mano** (autoloader, controladores, modelos y vistas, sin framework) para gestionar rutas de senderismo. Proyecto de la 1.ª evaluación del CFGS de Desarrollo de Aplicaciones Web.
+
+## ✨ Funcionalidades
+
+- Buscar rutas y ver el listado completo
+- Añadir, editar y borrar rutas (CRUD)
+- Añadir comentarios a cada ruta
+
+## 🗂️ Estructura
+
+| Carpeta | Contenido |
+| --- | --- |
+| `controllers/` | Lógica de cada acción |
+| `models/` | Acceso a datos |
+| `views/` | Plantillas de la interfaz |
+| `database/` | Base de datos |
+| `config/`, `lib/` | Configuración y utilidades |
+
+## 📝 Enunciado original
 
 Se desea crear una web de rutas de senderismo.
 
